@@ -1,0 +1,33 @@
+# model artifacts and outputs
+*.pkl
+*.json
+!results_summary.json
+
+# generated plots
+*.png
+
+# build script (one-time use)
+build_notebook.py
+
+# old notebook
+hull-tactical-submission.ipynb
+
+# catboost training logs
+catboost_info/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# macOS
+.DS_Store
+
+# editors
+.vscode/
+.idea/
